@@ -1,0 +1,15 @@
+package singlyLinkedList;
+
+import java.sql.SQLOutput;
+
+public class Main {
+    public static void main (String[] args){
+        singlyLinkedList<Integer> slist=new singlyLinkedList<Integer>();
+        slist.addFirst(10 );
+        slist.addFirst(20 );
+        slist.addFirst(30 );
+        slist.addFirst(40);
+        System.out.println(slist.getFirst());
+        System.out.println(slist.getList());
+    }
+}
