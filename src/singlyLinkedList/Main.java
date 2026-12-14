@@ -8,8 +8,13 @@ public class Main {
         slist.addFirst(10 );
         slist.addFirst(20 );
         slist.addFirst(30 );
-        slist.addFirst(40);
+        slist.addFirst(90);
+        slist.addFirst(80 );
+        slist.removeFirst();
         System.out.println(slist.getFirst());
+        slist.removeFirst();
         System.out.println(slist.getList());
+        slist.display();
     }
 }
+
